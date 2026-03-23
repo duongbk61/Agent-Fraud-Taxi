@@ -4,8 +4,16 @@ An AI-powered reasoning agent designed to explain why a taxi or ride-hailing tra
 
 Instead of an opaque `Yes/No` output from a traditional Machine Learning model or Rule Engine, this agent leverages **Google Gemini** (via the modern `google-genai` SDK) to act as a logic engine. It dynamically cross-references raw numerical transaction features against business-defined "Fraud Scenarios" and "Feature Meanings." The result is a highly readable, human-like investigation report that helps the Operations & Risk teams make confident decisions.
 
+## 🤔 Why This Matters? (The Agility of Agents)
+
+In a traditional fraud detection system, updating a Machine Learning model or a complex Rules Engine to catch a *newly discovered* fraud pattern often takes **weeks** of data collection, retraining, backtesting, and deployment.
+
+With this Agentic approach, adapting to new threats takes **seconds**. If fraudsters invent a new trick tomorrow, your Operations or Risk team simply opens the `knowledge/scenarios.md` text file, describes the new scheme in **plain English**, and the Agent immediately understands and begins catching it. 
+
+This unparalleled **agility** bridges the gap between rigid data metrics and rapid business response—empowering non-technical staff to steer the AI's logic directly.
+
 ## ✨ Features
-- **Scenario Knowledge Base**: An easily maintainable markdown file (`knowledge/scenarios.md`) outlining common fraud motives (e.g., Ghost Rides, Account Takeower, GPS Spoofing, Unpaid Collusions).
+- **Scenario Knowledge Base**: An easily maintainable markdown file (`knowledge/scenarios.md`) outlining common fraud motives (e.g., Ghost Rides, Account Takeover, GPS Spoofing, Unpaid Collusions).
 - **Feature Dictionary**: A straightforward definition file (`knowledge/features.md`) bridging hard data metrics to physical, real-world actions.
 - **Explainable AI (XAI)**: Transforms raw ML triggers into human-readable rationale.
 - **Batch Processing**: Capable of simultaneously evaluating a structured JSON array containing multiple suspended transactions.
